@@ -274,6 +274,15 @@ Odsek 7 upravuje regres: kancelária môže žiadať náhradu od zodpovednej oso
 
 Príklad: Nepoistené vozidlo poškodí zaparkovaný automobil. Poškodený si uplatní náhradu u kancelárie podľa odseku 2 písm. b) a kancelária potom požaduje vyplatenú sumu vrátane nákladov od vodiča alebo prevádzkovateľa nepoisteného vozidla.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Cdo/237/2021](https://obcan.justice.sk/content/public/item/d6b5158d-bf9f-492f-9009-f5fcd1332753) — 23. 8. 2023, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Cdo-237-2021.md)
+  > „Uvedené je v súlade aj s právnou vetou č. 54 uverejnenou v zbierke stanovísk NS SR a súdov SR č. 7/2017, podľa ktorej vodič motorového vozidla, ku ktorému nebola uzavretá poistná zmluva a ktorý nie je jeho prevádzkovateľom (vlastníkom), pričom ním spôsobil škodu, je pasívne vecne legitimovaný v konaní o náhradu plnenia poskytnutého Slovenskou kanceláriou poisťovateľov z poistného garančného fondu. Zodpovednosť prevádzateľa nevylučuje zodpovednosť vodiča, ktorý spôsobil škodu zavineným porušením právnej povinnosti podľa § 420 ods. 1 Občianskeho zákonníka.“
+- *NS SR* [4Cdo/112/2019](https://www.nsud.sk/data/att/1ae/515078.ae3d77.pdf) — 26. 2. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Cdo-112-2019.md)
+  > „Predmetom uplatneného nároku je tzv. postihové právo žalobcu v zmysle § 24 ods. 7 veta prvá v spojení s § 24 ods. 2 zákona č. 381/2001 Z.z. … ktoré ustanovenie je potrebné vykladať tak, že kancelária má právo postihu proti každému, kto za škodu zodpovedá a za koho plnila.“
+  >
+  > „To znamená, že v prípade poskytnutia poistného plnenia za škodu v zmysle § 24 ods. 2 písm. b) zákona č. 381/2001 Z.z. má právo postihu proti tomu, u koho je daná zodpovednosť za škodu spôsobenú prevádzkou motorového vozidla v zmysle príslušných ustanovení Občianskeho zákonníka o zodpovednosti za škodu.“
+
 ### § 24a
 
 **Znenie predpisu:**
