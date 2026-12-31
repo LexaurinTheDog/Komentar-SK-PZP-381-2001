@@ -118,8 +118,14 @@ Príklad: Elektrická kolobežka s konštrukčnou rýchlosťou 20 km/h a hmotnos
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [3Cdo/170/2018](https://www.nsud.sk/data/att/320/524492.5aee5a.pdf) — 23. 5. 2019, rozsudok · [karta rozhodnutia](judikatura/NS-SR-3Cdo-170-2018.md)
+- *NS SR* [3Cdo/170/2018](https://www.nsud.sk/data/att/320/524492.5aee5a.pdf) — 23. 5. 2019, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Cdo-170-2018.md)
   > „Dovolací súd nad rámec odôvodnenia tohto rozhodnutia (bod 16. až 16.1.) dopĺňa, že prevádzkovateľom motorového vozidla sa v zmysle § 2 písm. j) zákona č. 381/2001 Z.z. o povinnom zmluvnom poistení zodpovednosti za škodu spôsobenú prevádzkou motorového vozidla považuje fyzická osoba alebo právnická osoba, ktorá má právnu alebo faktickú možnosť disponovať s motorovým vozidlom. Vyžaduje sa tak určitá trvalosť práva dispozície s vecou. Spravidla ide o vlastníka motorového vozidla. Osobou oprávnenou disponovať s vecou je tiež nájomca, ktorému k predmetu nájmu nevzniká vlastnícke právo. Dočasný nájom motorového vozidla, ako to bolo v posudzovanom prípade, však nemá za následok aj zmenu v osobe prevádzkovateľa motorového vozidla. Rovnako tiež ani prípadná dohoda o tom, že sa po túto dobu stane nájomca prevádzkovateľom motorového vozidla, by bola v rozpore so zákonom a vo vzťahu k oprávnenému by nemala žiadne účinky.“
+
+**Trvalosť dispozície s vozidlom.** Pri hodnotení postavenia prevádzkovateľa najvyšší súd v bode 20.1 nad rámec dôvodov zrušenia rozhodnutia poukázal na vtedajšie písmeno j). Vyžadoval určitú trvalosť možnosti disponovať s vozidlom. Pripustil, že s vozidlom môže disponovať aj nájomca, no dočasný nájom v posudzovanej veci osobu prevádzkovateľa nezmenil. Ani dohoda strán o takejto zmene by podľa súdu nemala účinky voči oprávnenému. Ústavný súd následnú sťažnosť odmietol ako zjavne neopodstatnenú. V bode 31 nenašiel dôvod na výnimočný zásah proti zrušujúcemu rozhodnutiu. Zrušenie uznesenia najvyššieho súdu žiadala sťažovateľka v návrhu. Ústavný súd jej nevyhovel.
+
+*NS SR, uznesenie z 23. mája 2019, [3Cdo/170/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131069), ECLI:SK:NSSR:2019:1610205006.1, výrok a body 17 až 23.*
+
+*ÚS SR, uznesenie z 9. júna 2020, [I. ÚS 273/2020-59](https://www.ustavnysud.sk/docDownload/313966a8-0d1b-4b7c-a3db-383888ef7640), ECLI:SK:USSR:2020:1.US.273.2020.1, výrok a body 30, 31 a 34.*
 
 ### § 3 — Povinnosť uzavrieť poistnú zmluvu
 
@@ -628,13 +634,49 @@ Príklad: Chodca zrazí automobil; chodec si uplatní náhradu za bolesť a ušl
 
 - *NS SR* [4Obdo/2/2021](https://obcan.justice.sk/content/public/item/15985dcc-0edf-44a8-8bc2-5465e266a17a) — 29. 4. 2022, uznesenie · [karta rozhodnutia](judikatura/NS-SR-4Obdo-2-2021.md)
   > „Z vyššie uvedeného teda vyplýva záver, že poškodený má pri škode spôsobenej mu prevádzkou motorového vozidla možnosť voľby, či si uplatní nárok na jej náhradu iba voči škodcovi (§ 427 OZ), či priamo voči poisťovateľovi z povinného zmluvného poistenia zodpovednosti škodcu za spôsobenú škodu motorovým vozidlom … alebo si svoj nárok uplatní voči obom týmto subjektom súčasne. Plnenie na náhradu škody mu však patrí len jeden krát, teda plnenie jedného z týchto subjektov (poisťovateľ, poistený/škodca) spôsobuje zánik nároku poškodeného na náhradu škody voči druhému subjektu (solučné účinky plnenia poskytnutého jedným z uvedených subjektov na povinnosť plniť druhého povinného subjektu).“
-- *NS SR* [5Cdo/102/2017](https://www.nsud.sk/data/att/e5b/639068.44a0ec.pdf) — 23. 4. 2020, rozsudok · [karta rozhodnutia](judikatura/NS-SR-5Cdo-102-2017.md)
+- *NS SR* [5Cdo/102/2017](https://www.nsud.sk/data/att/e5b/639068.44a0ec.pdf) — 23. 4. 2020, uznesenie · [karta rozhodnutia](judikatura/NS-SR-5Cdo-102-2017.md)
   > „Toto ustanovenie (ktoré má charakter lex specialis) je potrebné vykladať tak, že na premlčanie nároku na náhradu škody, a ako vyplýva z vyššie uvedeného odôvodnia (bod 14 odôvodnenia) i na premlčanie nároku na náhradu nemajetkovej ujmy platí rovnaká právna úprava vo vzťahu k osobe, ktorá škodu spôsobila (škodcovi) i vo vzťahu k poisťovateľovi (poisťovni) tejto osoby a to v tom smere, že vo vzťahu k obidvom subjektom sa aplikuje právna úprava premlčania vyplývajúca z ustanovenia § 101 Občianskeho zákonníka (ktorá má charakter lex generalis), podľa ktorej sa toto právo premlčuje vo všeobecnej trojročnej premlčacej dobe“
   *Poznámka:* Rozhodnutie vykladá § 15 ods. 2 v staršom znení; pravidlo o premlčaní nároku proti poisťovateľovi je v súčasnom znení v § 15 ods. 3.
 - *NS SR* [2MCdo/9/2013](https://obcan.justice.sk/content/public/item/22f75ceb-5bc1-4c9a-ab07-17740956c96f) — 27. 8. 2014, rozsudok · [karta rozhodnutia](judikatura/NS-SR-2MCdo-9-2013.md)
   > „Postavenie škodcu a jeho poisťovateľa voči poškodenému je v takom prípade obdobné postaveniu dlžníka a ručiteľa voči veriteľovi, t. j. že ide o dva záväzky zaplatiť veriteľovi ten istý dlh, pričom veriteľ nemôže dostať to isté plnenie dvakrát.“
   >
   > „Tvrdenie generálneho prokurátora, že včasným uplatnením nároku u poisťovateľa je nárok včas uplatnený aj proti odporcovi 2/ ako škodcovi, nemá oporu v žiadnom zákonnom ustanovení, naopak je v rozpore s ustanovením § 15 zákona č. 381/2001 Z.z. … ktoré umožňuje poškodenému pri uplatnení si náhrady škody žalovať poisťovateľa alebo/aj škodcu.“
+
+**Čo znamená rovnaká úprava premlčania?** Najvyšší súd pri výklade vtedajšieho odseku 2 rozlíšil dĺžku premlčacej doby a jej spočívanie. Poškodení uplatnili nárok v trestnom konaní proti škodcovi. Spočívanie premlčacej doby voči nemu sa tým automaticky neprenieslo na poisťovateľa. Pri posudzovaní priameho nároku preto treba zistiť, proti komu poškodený konkrétny nárok uplatnil.
+
+*NS SR, uznesenie z 23. apríla 2020, [5Cdo/102/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=126817), ECLI:SK:NSSR:2020:8211203407.1, výrok a body 15.2 a 16.*
+
+**Premlčanie nároku pozostalých podľa znenia do 31. júla 2024.** Krajský súd v Prešove nepovažoval nárok proti poisťovateľovi za premlčaný. Senát 9C predložil veľkému senátu odlišný názor. Priamy nárok poškodeného podľa neho nebol nárokom poisteného na poistné plnenie, preto navrhoval nepoužiť § 104 Občianskeho zákonníka. Išlo o dôvod postúpenia veci. Vyhovujúcu časť rozsudku krajského súdu aj výroky o trovách veľký senát neskôr zrušil.
+
+*Krajský súd v Prešove, rozsudok zo 6. februára 2024, neskôr čiastočne zrušený, [13Co/66/2023](https://obcan.justice.sk/content/public/item/addf25d7-a986-4637-a166-95ff4acebdb1), ECLI:SK:KSPO:2024:8323200792.1, výrok a body 27 a 28.*
+
+*NS SR, postupujúci senát, uznesenie z 22. októbra 2025, [9Cdo/93/2024](https://obcan.justice.sk/content/public/item/6fa1e48d-f2ca-4a6e-a911-58fc85fa203c), ECLI:SK:NSSR:2025:8323200792.1, výrok a body 41 až 44.*
+
+**Prečo veľký senát rozsudok zrušil?** Pri nárokoch pozostalých podľa § 13 ods. 2 OZ uplatnených priamo proti poisťovateľovi podľa § 15 ods. 1 v znení účinnom do 31. júla 2024 veľký senát vychádzal z § 104 OZ. Premlčacia doba začínala plynúť rok po poistnej udalosti. V bode 73 súd osobitne vysvetlil zmenu od 1. augusta 2024 a odkázal na § 106 OZ. Dôvodom zrušenia vyhovujúcej časti rozsudku bola formulácia solidárnej povinnosti. Nároky proti škodcovi a poisťovateľovi majú odlišný právny základ. Plnením jedného zaniká v rozsahu plnenia povinnosť druhého.
+
+*NS SR, veľký senát občianskoprávneho kolégia, uznesenie z 12. mája 2026, [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b), ECLI:SK:NSSR:2026:8323200792.1, výrok a body 73 až 76 a 79 až 82.*
+
+**Ďalší postup.** Po vrátení veci odvolací súd vymedzil, v akom rozsahu už bolo zamietnutie nárokov právoplatné. V zostávajúcom rozsahu zrušil zamietavý výrok aj výrok o trovách a vec vrátil súdu prvej inštancie. Ten mal overiť prípadné plnenie pôvodných žalovaných. Uznesenie tak ešte neurčilo konečnú výšku plnenia poisťovateľa.
+
+*Krajský súd v Prešove, uznesenie z 3. júla 2026, [13Co/23/2026](https://obcan.justice.sk/content/public/item/d89d9d68-5d69-431b-b163-68338007e46f), ECLI:SK:KSPO:2026:8323200792.2, výrok a body 16 až 22.*
+
+**Kto zaplatil poškodenému?** Ak plnil sám poistený, hoci za neho mal plniť poisťovateľ, súd v rozhodnutí 4Obdo/2/2021 vysvetlil možnosť poisteného žiadať náhradu do výšky plnenia, ktoré mal poskytnúť poisťovateľ. Pri tomto regrese odvodil začiatok premlčacej doby od zaplatenia poškodenému. Veľký senát v bode 41 vysvetlil, že predmetom uvedeného konania bol regres poisteného, hoci sa súd v odôvodnení zaoberal aj priamym nárokom poškodeného. Pre posúdenie premlčania priameho nároku pozostalých treba odlíšiť aj časové znenie § 15.
+
+*NS SR, uznesenie z 29. apríla 2022, [4Obdo/2/2021](https://obcan.justice.sk/content/public/item/15985dcc-0edf-44a8-8bc2-5465e266a17a), ECLI:SK:NSSR:2022:1114203560.1, výrok a body 46 až 52.*
+
+*NS SR, veľký senát občianskoprávneho kolégia, uznesenie z 12. mája 2026, [1VCdo/9/2025](https://obcan.justice.sk/content/public/item/3bcaebdf-3aef-4368-829d-efccd1c47a6b), ECLI:SK:NSSR:2026:8323200792.1, body 41 a 73 až 76.*
+
+**Rovnaké plnenie z dvoch titulov.** V bodoch 28 až 30 súd rozlíšil náhradu škody proti škodcovi a osobitné právo poškodeného na plnenie proti poisťovateľovi. Pri postúpení žiadal zistiť, aká pohľadávka voči poisťovni v tom čase existovala. Priznávajúci výrok zrušil.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 31. 10. 2017, [2Cob/203/2016](https://obcan.justice.sk/content/public/item/a84c4c30-12d8-4fc5-b4c6-9f96a8644212), ECLI:SK:KSKE:2017:7113201737.1.*
+
+**Preukázanie doplatku.** Po vrátení veci okresný súd pri posúdení legitimácie postupníka nepovažoval odkaz na znalecký posudok za dostatočný. Pri hodnotení stavu v čase postúpenia prihliadol aj na oznámenie poisťovne spochybňujúce nárok (body 35 a 36). Žalobu zamietol.
+
+*Okresný súd Košice I, rozsudok zo dňa 24. 5. 2018, [31Cb/32/2013](https://obcan.justice.sk/content/public/item/18784f12-2fc9-4c5d-adfe-042b24625498), ECLI:SK:OSKE1:2018:7113201737.14.*
+
+**Priame uplatnenie a postúpenie.** Krajský súd v bodoch 31 až 33 uznal možnosť priameho uplatnenia, no pri skúmaní predmetu zmluvy považoval za dlžníka náhrady škody škodcu. Potvrdil zamietnutie žaloby postupníka. Záver sa týka označenej pohľadávky a nemožno ho vydávať za všeobecný zákaz postúpenia.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 28. 6. 2019, [2Cob/186/2018](https://obcan.justice.sk/content/public/item/ab4ae3eb-7127-4c52-b50a-89b38c371452), ECLI:SK:KSKE:2019:7113201737.2.*
 
 ### § 15a — Likvidačný zástupca
 
